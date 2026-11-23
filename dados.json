@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-19T17:12:19-03:00",
+  "atualizadoEm": "2026-11-23T17:09:46-03:00",
   "produtos": [
     {
       "codigo": "67102",
@@ -131,14 +131,14 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.11794,
-      "saldoKg": 42.1,
-      "saldoUnidade": 26.0,
+      "saldoKg": 39.04,
+      "saldoUnidade": 30.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 26.0,
-          "kg": 3.07,
-          "reservadoM": 230.0
+          "metros": 30.0,
+          "kg": 3.54,
+          "reservadoM": 200.0
         },
         {
           "rotulo": "Bobina D",
@@ -318,19 +318,13 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.263,
-      "saldoKg": 43.4,
-      "saldoUnidade": 165.0,
+      "saldoKg": 32.88,
+      "saldoUnidade": 125.0,
       "bobinas": [
         {
-          "rotulo": "Bobina B",
-          "metros": 20.0,
-          "kg": 5.26,
-          "reservadoM": 0.0
-        },
-        {
           "rotulo": "Bobina C",
-          "metros": 145.0,
-          "kg": 38.14,
+          "metros": 125.0,
+          "kg": 32.88,
           "reservadoM": 0.0
         }
       ]
@@ -903,7 +897,7 @@
       "unidade": "pc",
       "peso": 0.97,
       "saldoKg": 1137.15,
-      "saldoUnidade": 797.0
+      "saldoUnidade": 737.0
     },
     {
       "codigo": "1316183",
@@ -1180,13 +1174,13 @@
       "familia": "aluminio",
       "unidade": "mt",
       "peso": 0.10256,
-      "saldoKg": 92.3,
-      "saldoUnidade": 900.0,
+      "saldoKg": 71.79,
+      "saldoUnidade": 700.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 900.0,
-          "kg": 92.3,
+          "metros": 700.0,
+          "kg": 71.79,
           "reservadoM": 0.0
         }
       ]
@@ -1305,13 +1299,13 @@
       "familia": "aluminio",
       "unidade": "mt",
       "peso": 0.16994,
-      "saldoKg": 70.35,
-      "saldoUnidade": 500.0,
+      "saldoKg": 66.83,
+      "saldoUnidade": 475.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 500.0,
-          "kg": 84.97,
+          "metros": 475.0,
+          "kg": 80.72,
           "reservadoM": 0.0
         }
       ]
