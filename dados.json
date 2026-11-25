@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-23T17:09:46-03:00",
+  "atualizadoEm": "2026-11-25T08:28:33-03:00",
   "produtos": [
     {
       "codigo": "67102",
@@ -131,20 +131,14 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.11794,
-      "saldoKg": 39.04,
+      "saldoKg": 3.66,
       "saldoUnidade": 30.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
           "metros": 30.0,
           "kg": 3.54,
-          "reservadoM": 200.0
-        },
-        {
-          "rotulo": "Bobina D",
-          "metros": 0.0,
-          "kg": 0.0,
-          "reservadoM": 100.0
+          "reservadoM": 0.0
         }
       ]
     },
@@ -172,7 +166,7 @@
       "unidade": "mt",
       "peso": 0.142,
       "saldoKg": 872.93,
-      "saldoUnidade": 6062.0,
+      "saldoUnidade": 5662.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
@@ -182,9 +176,9 @@
         },
         {
           "rotulo": "Bobina B",
-          "metros": 5983.0,
-          "kg": 849.59,
-          "reservadoM": 0.0
+          "metros": 5583.0,
+          "kg": 792.79,
+          "reservadoM": 400.0
         }
       ]
     },
@@ -266,13 +260,13 @@
       "unidade": "mt",
       "peso": 0.21,
       "saldoKg": 145.97,
-      "saldoUnidade": 690.0,
+      "saldoUnidade": 540.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 690.0,
-          "kg": 144.9,
-          "reservadoM": 0.0
+          "metros": 540.0,
+          "kg": 113.4,
+          "reservadoM": 150.0
         }
       ]
     },
@@ -318,9 +312,15 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.263,
-      "saldoKg": 32.88,
-      "saldoUnidade": 125.0,
+      "saldoKg": 648.3,
+      "saldoUnidade": 465.0,
       "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 340.0,
+          "kg": 89.42,
+          "reservadoM": 2000.0
+        },
         {
           "rotulo": "Bobina C",
           "metros": 125.0,
@@ -335,8 +335,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.28277,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 127.25,
+      "saldoUnidade": 0.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 0.0,
+          "kg": 0.0,
+          "reservadoM": 450.0
+        }
+      ]
     },
     {
       "codigo": "357250",
@@ -344,8 +352,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.31,
-      "saldoKg": 0.62,
-      "saldoUnidade": 0.0
+      "saldoKg": 961.31,
+      "saldoUnidade": 254.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 254.0,
+          "kg": 78.74,
+          "reservadoM": 2845.0
+        }
+      ]
     },
     {
       "codigo": "351220",
@@ -380,8 +396,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.31,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 15.5,
+      "saldoUnidade": 0.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 0.0,
+          "kg": 0.0,
+          "reservadoM": 50.0
+        }
+      ]
     },
     {
       "codigo": "5019129",
@@ -425,8 +449,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.355,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 1139.2,
+      "saldoUnidade": 439.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 439.0,
+          "kg": 155.84,
+          "reservadoM": 2770.0
+        }
+      ]
     },
     {
       "codigo": "5019170",
@@ -523,8 +555,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.35973,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 1247.18,
+      "saldoUnidade": 591.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 591.0,
+          "kg": 212.6,
+          "reservadoM": 2876.0
+        }
+      ]
     },
     {
       "codigo": "507290",
@@ -541,8 +581,22 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.444,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 2486.4,
+      "saldoUnidade": 1350.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 1350.0,
+          "kg": 599.4,
+          "reservadoM": 2500.0
+        },
+        {
+          "rotulo": "Bobina B",
+          "metros": 0.0,
+          "kg": 0.0,
+          "reservadoM": 1750.0
+        }
+      ]
     },
     {
       "codigo": "501270",
@@ -586,8 +640,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.6,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 729.82,
+      "saldoUnidade": 420.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 420.0,
+          "kg": 252.0,
+          "reservadoM": 780.0
+        }
+      ]
     },
     {
       "codigo": "701200",
@@ -663,8 +725,16 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.78938,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 1015.01,
+      "saldoUnidade": 803.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 803.0,
+          "kg": 633.87,
+          "reservadoM": 500.0
+        }
+      ]
     },
     {
       "codigo": "9519250",
@@ -896,8 +966,8 @@
       "familia": "barra",
       "unidade": "pc",
       "peso": 0.97,
-      "saldoKg": 1137.15,
-      "saldoUnidade": 737.0
+      "saldoKg": 503.5,
+      "saldoUnidade": 0.0
     },
     {
       "codigo": "1316183",
@@ -905,8 +975,8 @@
       "familia": "barra",
       "unidade": "pc",
       "peso": 0.485,
-      "saldoKg": 10.93,
-      "saldoUnidade": 23.0
+      "saldoKg": 0.0,
+      "saldoUnidade": 0.0
     },
     {
       "codigo": "3414",
@@ -914,8 +984,8 @@
       "familia": "barra",
       "unidade": "pc",
       "peso": 1.88093,
-      "saldoKg": 80.24,
-      "saldoUnidade": 43.0
+      "saldoKg": 0.0,
+      "saldoUnidade": 0.0
     },
     {
       "codigo": "34143",
@@ -1299,13 +1369,13 @@
       "familia": "aluminio",
       "unidade": "mt",
       "peso": 0.16994,
-      "saldoKg": 66.83,
-      "saldoUnidade": 475.0,
+      "saldoKg": 64.02,
+      "saldoUnidade": 455.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 475.0,
-          "kg": 80.72,
+          "metros": 455.0,
+          "kg": 77.32,
           "reservadoM": 0.0
         }
       ]
@@ -1333,8 +1403,16 @@
       "familia": "aluminio",
       "unidade": "mt",
       "peso": 0.1011,
-      "saldoKg": 0.0,
-      "saldoUnidade": 0.0
+      "saldoKg": 1011.0,
+      "saldoUnidade": 0.0,
+      "bobinas": [
+        {
+          "rotulo": "Bobina A",
+          "metros": 0.0,
+          "kg": 0.0,
+          "reservadoM": 10000.0
+        }
+      ]
     },
     {
       "codigo": "31851",
