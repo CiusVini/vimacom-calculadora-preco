@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T11:59:26-03:00",
+  "atualizadoEm": "2026-12-03T16:59:06-03:00",
   "produtos": [
     {
       "codigo": "67102",
@@ -342,13 +342,13 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.31,
-      "saldoKg": 15.81,
-      "saldoUnidade": 49.0,
+      "saldoKg": 16.12,
+      "saldoUnidade": 50.0,
       "bobinas": [
         {
           "rotulo": "Bobina A",
-          "metros": 49.0,
-          "kg": 15.19,
+          "metros": 50.0,
+          "kg": 15.5,
           "reservadoM": 0.0
         }
       ]
@@ -555,13 +555,13 @@
       "familia": "cobre",
       "unidade": "mt",
       "peso": 0.444,
-      "saldoKg": 22.2,
-      "saldoUnidade": 50.0,
+      "saldoKg": 13.32,
+      "saldoUnidade": 30.0,
       "bobinas": [
         {
           "rotulo": "Bobina B",
-          "metros": 50.0,
-          "kg": 22.2,
+          "metros": 30.0,
+          "kg": 13.32,
           "reservadoM": 0.0
         }
       ]
