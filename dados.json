@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T10:46:27-03:00",
+  "atualizadoEm": "2026-12-08T11:11:44-03:00",
   "produtos": [
     {
       "codigo": "67102",
@@ -1940,7 +1940,7 @@
       "descricao": "CABO AL QUADRUPLEX 50MM XLPE 0,6/1KV PT/CZ/VM/AZ NI",
       "familia": "aluminio",
       "unidade": "mt",
-      "peso": 0.62108,
+      "peso": 0.64163,
       "saldoKg": 0.0,
       "saldoUnidade": 0.0
     },
@@ -1949,7 +1949,7 @@
       "descricao": "CABO AL QUADRUPLEX 50MM XLPE 0,6/1KV PT/CZ/VM NU",
       "familia": "aluminio",
       "unidade": "mt",
-      "peso": 0.64163,
+      "peso": 0.62108,
       "saldoKg": 0.0,
       "saldoUnidade": 0.0
     },
