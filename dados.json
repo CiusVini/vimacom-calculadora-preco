@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T17:09:36-03:00",
+  "atualizadoEm": "2026-12-18T09:32:15-03:00",
   "produtos": [
     {
       "codigo": "67102",
@@ -1415,16 +1415,8 @@
       "familia": "aluminio",
       "unidade": "mt",
       "peso": 0.1011,
-      "saldoKg": 3033.0,
-      "saldoUnidade": 0.0,
-      "bobinas": [
-        {
-          "rotulo": "Bobina A",
-          "metros": 0.0,
-          "kg": 0.0,
-          "reservadoM": 30000.0
-        }
-      ]
+      "saldoKg": 0.0,
+      "saldoUnidade": 0.0
     },
     {
       "codigo": "31851",
